@@ -1,0 +1,11 @@
+.caja-padding{
+background-color: red;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.caja-margin{
+    background-color: blue;
+    margin: 0px;
+    border: 1px solid black;
+}
